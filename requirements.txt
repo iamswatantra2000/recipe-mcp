@@ -1,0 +1,5 @@
+fastmcp==3.4.7
+langchain-tavily==0.2.18
+langchain-anthropic==1.6.0
+python-dotenv==1.2.3
+pydantic==2.13.4
